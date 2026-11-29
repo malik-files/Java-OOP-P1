@@ -3,7 +3,7 @@ import java.util.ArrayList;
 /**
  *This class contains all the necessary methods to centre a paragraph of text: centre alignment.
  *
- * @author 220034617
+ * @author 
  */
 public class Centre {
     /**
