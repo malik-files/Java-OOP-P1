@@ -3,7 +3,7 @@ import java.util.ArrayList;
 /**
  *This class exists to encapsulate the right alignment method.
  *
- * @author 220034617
+ * @author 
  */
 public class Right {
     /**
