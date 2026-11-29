@@ -3,7 +3,7 @@ import java.util.Arrays;
 /**
  * The class TextAlignment contains the main method to call the specific alignment classes.
  *
- * @author 220034617
+ * @author 
  */
 
 public class TextAlignment {
