@@ -1,7 +1,7 @@
 /**
  * This class exists to encapsulate the left alignment method.
  *
- * @author 220034617
+ * @author 
  */
 public class Left {
     /**
