@@ -1,7 +1,7 @@
 /**
  * The Justify class exists to encapsulate the justify method.
  *
- * @author 220034617
+ * @author 
  *
  */
 public class Justify {
