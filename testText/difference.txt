@@ -1,0 +1,404 @@
+*** my-file.txt	2025-10-14 17:31:17.910015000 +0100
+--- expected.out	2025-10-14 17:30:01.419196000 +0100
+***************
+*** 12,14 ****
+  hist-
+! oric
+  charm
+--- 12,14 ----
+  hist-
+! oric 
+  charm
+***************
+*** 16,18 ****
+  cotl-
+! and,
+  one 
+--- 16,18 ----
+  cotl-
+! and, 
+  one 
+***************
+*** 21,33 ****
+  acad-
+! emic
+  jour-
+! ney
+  has 
+! take-
+! n an 
+! exci-
+! ting
+  turn 
+  as t-
+! hey
+  delve
+--- 21,33 ----
+  acad-
+! emic 
+  jour-
+! ney 
+  has 
+! taken
+! an e-
+! xcit-
+! ing 
+  turn 
+  as t-
+! hey 
+  delve
+***************
+*** 35,44 ****
+  the 
+! worl-
+! d of 
+! prog-
+! ramm-
+! ing.
+  With 
+  a th-
+! irst
+  for 
+--- 35,44 ----
+  the 
+! world
+! of p-
+! rogr-
+! ammi-
+! ng. 
+  With 
+  a th-
+! irst 
+  for 
+***************
+*** 48,50 ****
+  pass-
+! ion
+  for 
+--- 48,50 ----
+  pass-
+! ion 
+  for 
+***************
+*** 53,63 ****
+  solv-
+! ing,
+  this 
+  dili-
+! gent
+  stud-
+! ent
+  has 
+  emba-
+! rked
+  on a 
+--- 53,63 ----
+  solv-
+! ing, 
+  this 
+  dili-
+! gent 
+  stud-
+! ent 
+  has 
+  emba-
+! rked 
+  on a 
+***************
+*** 66,68 ****
+  ng q-
+! uest
+  to m-
+--- 66,68 ----
+  ng q-
+! uest 
+  to m-
+***************
+*** 72,79 ****
+  icac-
+! ies
+  of J-
+! ava,
+  a ve-
+  rsat-
+! ile
+  and 
+--- 72,79 ----
+  icac-
+! ies 
+  of J-
+! ava, 
+  a ve-
+  rsat-
+! ile 
+  and 
+***************
+*** 81,86 ****
+  ly-u-
+! sed
+  prog-
+  ramm-
+! ing
+  lang-
+--- 81,86 ----
+  ly-u-
+! sed 
+  prog-
+  ramm-
+! ing 
+  lang-
+***************
+*** 90,94 ****
+  ures-
+! que
+  camp-
+! us,
+  with 
+--- 90,94 ----
+  ures-
+! que 
+  camp-
+! us, 
+  with 
+***************
+*** 105,111 ****
+  nspi-
+! ring
+  back-
+! drop
+  to t-
+! heir
+  codi-
+--- 105,111 ----
+  nspi-
+! ring 
+  back-
+! drop 
+  to t-
+! heir 
+  codi-
+***************
+*** 115,117 ****
+  Thro-
+! ugh
+  lect-
+--- 115,117 ----
+  Thro-
+! ugh 
+  lect-
+***************
+*** 119,121 ****
+  hand-
+! s-on
+  labs,
+--- 119,121 ----
+  hand-
+! s-on 
+  labs,
+***************
+*** 129,137 ****
+  stud-
+! ent
+  is n-
+  ot o-
+! nly
+  honi-
+  ng t-
+! heir
+  codi-
+--- 129,137 ----
+  stud-
+! ent 
+  is n-
+  ot o-
+! nly 
+  honi-
+  ng t-
+! heir 
+  codi-
+***************
+*** 140,154 ****
+  but 
+! also
+  lear-
+! ning
+  to t-
+! hink
+  crit-
+  ical-
+! ly,
+  anal-
+! yze
+  algo-
+  rith-
+! ms,
+  and 
+--- 140,154 ----
+  but 
+! also 
+  lear-
+! ning 
+  to t-
+! hink 
+  crit-
+  ical-
+! ly, 
+  anal-
+! yze 
+  algo-
+  rith-
+! ms, 
+  and 
+***************
+*** 157,159 ****
+  oftw-
+! are
+  solu-
+--- 157,159 ----
+  oftw-
+! are 
+  solu-
+***************
+*** 167,171 ****
+  cati-
+! ons.
+  So..-
+! ...
+  With 
+--- 167,171 ----
+  cati-
+! ons. 
+  So..-
+! ... 
+  With 
+***************
+*** 174,176 ****
+  of c-
+! ode
+  they 
+--- 174,176 ----
+  of c-
+! ode 
+  they 
+***************
+*** 178,180 ****
+  e, t-
+! hey
+  inch 
+--- 178,180 ----
+  e, t-
+! hey 
+  inch 
+***************
+*** 183,188 ****
+  beco-
+! ming
+  a pr-
+  ofic-
+! ient
+  Java 
+--- 183,188 ----
+  beco-
+! ming 
+  a pr-
+  ofic-
+! ient 
+  Java 
+***************
+*** 192,194 ****
+  quip-
+! ped
+  to t-
+--- 192,194 ----
+  quip-
+! ped 
+  to t-
+***************
+*** 201,203 ****
+  digi-
+! tal
+  age 
+--- 201,203 ----
+  digi-
+! tal 
+  age 
+***************
+*** 221,229 ****
+  rovi-
+! des
+  the 
+  perf-
+! ect
+  envi-
+  ronm-
+! ent
+  for 
+--- 221,229 ----
+  rovi-
+! des 
+  the 
+  perf-
+! ect 
+  envi-
+  ronm-
+! ent 
+  for 
+***************
+*** 234,236 ****
+  llec-
+! tual
+  curi-
+--- 234,236 ----
+  llec-
+! tual 
+  curi-
+***************
+*** 239,250 ****
+  nd t-
+! heir
+  jour-
+! ney
+  into 
+  the 
+! worl-
+! d of 
+! Java 
+  is j-
+! ust
+  the 
+--- 239,250 ----
+  nd t-
+! heir 
+  jour-
+! ney 
+  into 
+  the 
+! world
+! of J-
+! ava 
+  is j-
+! ust 
+  the 
+***************
+*** 256,258 ****
+  acad-
+! emic
+  and 
+--- 256,258 ----
+  acad-
+! emic 
+  and 
+***************
+*** 260,264 ****
+  essi-
+! onal
+  adve-
+  ntur-
+! e.
+--- 260,265 ----
+  essi-
+! onal 
+  adve-
+  ntur-
+! e. 
+! 
